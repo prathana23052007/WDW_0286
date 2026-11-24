@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms: Input Elements, Label and Fieldset</title>
+    </head>
+    <body>
+        <form>
+           <fieldset>
+            <legend>Personal Details</legend><br><br>
+            <label for="Username">Name:</label>
+            <input type="text" id="Username" name="Username"><br><br>
+            <lable for="email">Email:</lable>
+            <input type="text" id="Email" name="Email" placeholder="name@example.com"required><br><br>
+            <label for="Password">Password:</label>
+            <input type="text" id="Password" name="Password" minlength="8" required><br><br>
+            <label for="Gender">Gender:</label>
+            <input type="radio" id="male" name="Gender" value="male">
+            <label for="male">Male</label>
+            <input type="female" id="female" name="Gender" value="female">
+            <label for="female">Female</label><br><br>
+            <label for="Hobbies">Hobbies</label>
+            <input type="checkbox" id="reading" name="Hobbies" value="reading">
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="coding" name="Hobbies" value="coding">
+            <label for="coding">Coding</label><br><br>
+            <label for="dob">DOB:</label>
+            <input type="integers" id="DOB" name="DOB">
+           </fieldset>
+        </form>
+
+    </body>
+</html>

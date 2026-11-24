@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+    <title>My First HTML Page</title>
+</HEAD>
+<BODY>
+<p> <h1> Hello, Web! </h1> </p>
+<p> This is my first HTML page. </p>
+</BODY>
+</HTML>

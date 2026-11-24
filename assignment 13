@@ -1,0 +1,30 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Rowspan and Colspan</title>
+    </head>
+    <body><b>Weekly Timetable</b>
+    <table border="1" cellspacing="0" cellpadding="1">
+        <tr>
+         <th><b>Day</b></th>
+         <th><b>9-10</b></th>
+         <th><b>10-11</b></th>
+         <th><b>11-12</b></th>
+        </tr>
+        <tr>
+            <td>mon</td>
+            <td>Maths</td>
+            <td>HTML</td>
+            <td rowspan="2">Web Lab</td>
+        </tr>
+        <tr>
+            <td>tue</td>
+            <td>DBMS</td>
+            <td>OS</td>
+         </tr>
+         <tr>
+            <td>Wed</td>
+            <td colspan ="3">Seminar</td> 
+         </tr>
+        </body>
+   </table>

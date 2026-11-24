@@ -1,0 +1,18 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Forms Attributes and Input Validation</title>
+    </head>
+      <body>
+         <form>
+            <input type="text" id="fullname" placeholder="fullname" required><br><br>
+             <input type="email"  name="email" placeholder="you@college.edu" required><br><br>
+             <input type="text" name="mobile" placeholder="10-digit mobile" pattern="[0-9]{10}" title="Enter exactly 10 digits" required><br><br>
+             <input type="password" name="password" placeholder="Min 6 characters" minlength="6" required><br><br>
+             <input type="number" name="Age" placeholder="Age(18...)" min="1" max="30" required><br><br>
+               <button type="submit">Register</button>
+          </form>
+       </body>
+</html>
+
+            

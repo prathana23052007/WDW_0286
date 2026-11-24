@@ -1,0 +1,42 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>Nested and Responsive Tables</title>
+    </head>
+    <div class="table-container">
+    <table border="1" cellspacing="0" cellpadding="1">
+        <tr>
+            <th><b>Day</b><th>
+            <th><b>Lab Batches</b></th>
+            <th><b>Faculty</b></th>
+            <th><b>Room</b></th>
+            <th><b>Time</b></th>
+        </tr>
+        <thead>
+            <tbody>
+        <tr>
+            <td rowspan="3">Fiday</td>
+            <td>
+                <table class="nested-table" border="1" cellspacing="0" cellpadding="4">
+                <tr>
+                   <th><b>Batch</b></th>
+                   <th><b>System</b></th>
+                </tr>
+                <tr>
+                    <td>A1</td>
+                    <td>PC 1-20</td>
+                </tr>
+                <tr>
+                    <td>A2</td>
+                    <td>PC 21-40</td>
+                </tr>
+            </tr>
+            </table>
+           </td> 
+            <td rowspan="3">Dr. Sharma</td>
+            <td rowspan="3">Lab 2</td>
+            <td rowspan="3">2-4 PM</td>
+         </tr>
+    </table>
+    </div>
+    </html>

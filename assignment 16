@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Select, Textarea and Buttons</title>
+    </head>
+    <body>
+        <form>
+            <label for="course">Course:</label>
+                <select id="course" name="course">
+                     <option value="ece">ECE</option>
+                     <option value="CSE">CSE</option>
+                     <option value="me">ME</option>
+                     <option value="civil">CIVIL</option>
+                 </select><br><br>
+            <label for="feedback">Feedback:</label><br>
+             <textarea id="feedback"  name="Feedback" rows="4" cols="28" placeholder="Write here"></textarea><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">Click Me</button>
+     </form>   
+    </body>
+</html>
