@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Accessibility</title>
+        <title> Accessibility </title>
     </head>
     <body>
         <a href="#main-content">Skip to main content</a><br>
@@ -21,7 +21,7 @@
 
             <form role="search">
                 <label for="search-input">Search:</label>
-                <input type="text" id="Search-input" name="search:" aria-lable="search in site">
+                <input type="text" id="Search-input" name="search:" aria-label="search in site">
             </form>
         </main>
     </body>
