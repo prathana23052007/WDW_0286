@@ -6,7 +6,7 @@
     <body>
         
         <table border="1">
-            <caption>Students Marks</caption>
+            <caption> Students Marks </caption>
            <tr>
             <th>Roll</th>
             <th>Name</th>
@@ -24,7 +24,7 @@
 </tr>
 <tr>
     <td colspan="2">Average</td>
-    <td>88.5</td>
+    <td>88.50</td>
 </tr>
         </table>
     </body>
