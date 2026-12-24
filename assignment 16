@@ -7,8 +7,8 @@
         <form>
             <label for="course">Course:</label>
                 <select id="course" name="course">
+                     <option value="cse">CsE</option>
                      <option value="ece">ECE</option>
-                     <option value="CSE">CSE</option>
                      <option value="me">ME</option>
                      <option value="civil">CIVIL</option>
                  </select><br><br>
