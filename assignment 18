@@ -14,7 +14,7 @@
              <th scope="col">Fees</th>
            </tr>
            <tr>
-              <td> B.Tech CSE</td>
+              <td> B.Tech CSE DS</td>
               <td> 120 </td>
               <td>  &#8377; 90,000 </td>
            </tr>
@@ -33,7 +33,7 @@
                      <input type="email" id="email" name="email" placeholder="name@example.com" required><br> <br>
                      <label for="course">Course:</label><br>
                      <select id="course" name="course">
-                      <option value="B.Tech CSE">B.Tech CSE</option>
+                      <option value="B.Tech CSE DS">B.Tech CSE DS</option>
                       <option value="BCA">BCA </option>
                      </select><br><br>
                      <label for="statement">Statement:</label><br>
@@ -41,6 +41,6 @@
                      <button type="submit">Apply</button>
                    </fieldset>
                </form>
-         <p style="background-color: blue; color: white; text-align: center; padding: 10px;"> &copy; 2026 ABC College</p>
+         <p style="background-color: blue; color: white; text-align: center; padding: 10px;"> &copy; 2026 XYZ College</p>
    </body>
 </html>   
