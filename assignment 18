@@ -41,6 +41,6 @@
                      <button type="submit">Apply</button>
                    </fieldset>
                </form>
-         <p style="background-color: blue; color: white; text-align: center; padding: 10px;"> &copy; 2026 XYZ College</p>
+         <p style="background-color: blue; color: white; text-align: center; padding: 10px;"> &copy; 2026 ABC College</p>
    </body>
 </html>   
