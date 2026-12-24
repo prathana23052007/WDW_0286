@@ -17,7 +17,7 @@
         <tr>
             <td rowspan="3">Fiday</td>
             <td>
-                <table class="nested-table" border="1" cellspacing="0" cellpadding="4">
+                <table class="nested-table" border="1" cellpadding="4" cellspacing="0" >
                 <tr>
                    <th><b>Batch</b></th>
                    <th><b>System</b></th>
