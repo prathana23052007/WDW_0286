@@ -27,6 +27,5 @@
             <input type="integers" id="DOB" name="DOB">
            </fieldset>
         </form>
-
     </body>
 </html>
