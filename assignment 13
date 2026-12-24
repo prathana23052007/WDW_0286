@@ -12,13 +12,13 @@
          <th><b>11-12</b></th>
         </tr>
         <tr>
-            <td>mon</td>
+            <td>Mon</td>
             <td>Maths</td>
             <td>HTML</td>
             <td rowspan="2">Web Lab</td>
         </tr>
         <tr>
-            <td>tue</td>
+            <td>Tue</td>
             <td>DBMS</td>
             <td>OS</td>
          </tr>
