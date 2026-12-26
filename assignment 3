@@ -3,7 +3,7 @@
     <head>
         <title>Block and inline elements</title>
         <style>
-            div {background-color: lightblue; margin-bottom: 4px;}
+            div {background-color: lightblue; margin-bottom: 5px;}
             span {background-color: Lightgreen;}
         </style>
     </head>
