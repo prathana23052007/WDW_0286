@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+}
+
+/* Base styles are for mobile (mobile-first) */
+/* Navbar: logo | links | actions */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222222;
+  padding: 0 1.5rem;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 0.8rem 0;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: block;
+  color: #ffffff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* menu hidden until checkbox is checked */
+.links {
+  display: none;
+  flex-direction: column;
+  order: 4;
+  width: calc(100% + 3rem);
+  list-style: none;
+  margin: 0 -1.5rem;
+  padding: 0.5rem 1.5rem;
+  text-align: center;
+  background-color: #333333;
+}
+
+#menu-toggle:checked ~ .links {
+  display: flex;
+}
+
+.links a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.8rem 0.9rem;
+  font-size: 0.9rem;
+}
+
+.actions a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-left: 1rem;
+}
+
+.links a:hover,
+.actions a:hover {
+  color: #ffc107;
+}
+
+/* Tablet and desktop */
+@media (min-width: 769px) {
+  .navbar {
+    flex-wrap: nowrap;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .links,
+  #menu-toggle:checked ~ .links {
+    display: flex;
+    flex-direction: row;
+    order: 0;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+  }
+}
